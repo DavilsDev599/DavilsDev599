@@ -1,8 +1,10 @@
-# 👨‍💻 Olá, eu sou Davi!
+# 👨‍💻 Olá, eu sou Davi Laurindo!
 
-### 🚀 Desenvolvedor Web em evolução
+### 🚀 Desenvolvedor Web | Estudante de Tecnologia
 
-Sou estudante de tecnologia e entusiasta do desenvolvimento web. Estou constantemente aprendendo, desenvolvendo projetos e aprimorando minhas habilidades para transformar ideias em soluções digitais.
+Sou estudante de Informática e entusiasta da tecnologia, com foco em desenvolvimento web. Gosto de transformar ideias em projetos, resolver problemas e explorar novas tecnologias.
+
+Atualmente, estou aprimorando minhas habilidades em programação, desenvolvendo projetos práticos e buscando evoluir constantemente como desenvolvedor.
 
 ---
 
@@ -13,25 +15,36 @@ Sou estudante de tecnologia e entusiasta do desenvolvimento web. Estou constante
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
 </div>
 
 ---
 
 ### 📚 Atualmente
 
-- 🌱 Aprimorando meus conhecimentos em desenvolvimento web.
-- 🛠️ Desenvolvendo projetos para praticar programação.
-- 🎯 Buscando evoluir minhas habilidades e aprender novas tecnologias.
+- 🌱 Aprofundando meus conhecimentos em desenvolvimento web.
+- 💻 Desenvolvendo sites e sistemas para projetos práticos.
+- 🗄️ Aprimorando conhecimentos em banco de dados.
+- 🔧 Aprendendo a resolver problemas e trabalhar com sistemas existentes.
+- 🎯 Buscando novos desafios e oportunidades de aprendizado.
 
 ---
 
-### 📊 GitHub
+### 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+</div>
 
 ---
 
-> 💡 Sempre aprendendo, sempre evoluindo, sempre construindo.
+### 📫 Vamos nos conectar?
+
+- 💼 GitHub: [Meus projetos](https://github.com/SEU_USUARIO)
+
+---
+
+> 💡 Transformando aprendizado em projetos e ideias em soluções.
